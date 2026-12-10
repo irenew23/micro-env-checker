@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micro-env-checker"
+version = "0.3.5"
+description = "Lightweight Python CLI utility (ecaa73) for env checker with clean stdout formatting."
+authors = [{ name = "irenew23" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"
